@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | AquaModel Consulting</title>
+  <meta name="description" content="Hydrological modelling, hydraulic modelling, eutrophication modelling, groundwater modelling, WFD river basin management plans and more." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body{font-family:'Inter',sans-serif;}
+    .gradient-text{background:linear-gradient(90deg,#38bdf8,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .btn-primary{background:linear-gradient(90deg,#0ea5e9,#10b981);transition:opacity .2s;}
+    .btn-primary:hover{opacity:.9;}
+    html{scroll-behavior:smooth;}
+    .mobile-menu{display:none;} .mobile-menu.open{display:block;}
+    .service-card{border-top:4px solid;}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+<div style="position:sticky;top:0;z-index:9999;background:#f59e0b;color:#111;font:600 13px/1.4 Inter,system-ui,sans-serif;text-align:center;padding:6px 12px">Demo website template by creative-nik — AquaModel Consulting is a fictional company; team members, projects, testimonials and contact details are placeholders.</div>
+
+<nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="../" class="flex items-center gap-2">
+      <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center">
+        <i class="fas fa-water text-white text-sm"></i>
+      </div>
+      <span class="font-bold text-xl text-blue-900">AquaModel<span class="text-teal-500">.</span></span>
+    </a>
+    <div class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-700">
+      <a href="../" class="hover:text-blue-600 transition ">Home</a><a href="../services/" class="hover:text-blue-600 transition text-blue-700 font-semibold">Services</a><a href="../projects/" class="hover:text-blue-600 transition ">Projects</a><a href="../methodology/" class="hover:text-blue-600 transition ">Methodology</a><a href="../tools/" class="hover:text-blue-600 transition ">Tools</a><a href="../team/" class="hover:text-blue-600 transition ">Team</a><a href="../resources/" class="hover:text-blue-600 transition ">Resources</a>
+      <a href="../contact/" class="bg-gradient-to-r from-blue-600 to-teal-500 text-white px-4 py-2 rounded-lg text-sm font-semibold ">Contact Us</a>
+    </div>
+    <button onclick="document.getElementById('mobileMenu').classList.toggle('open')" class="md:hidden text-gray-700 text-xl">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu md:hidden bg-white border-t px-4 py-3 space-y-2 text-sm font-medium text-gray-700">
+    <a href="../" class="block py-1 ">Home</a><a href="../services/" class="block py-1 text-blue-700 font-semibold">Services</a><a href="../projects/" class="block py-1 ">Projects</a><a href="../methodology/" class="block py-1 ">Methodology</a><a href="../tools/" class="block py-1 ">Tools</a><a href="../team/" class="block py-1 ">Team</a><a href="../resources/" class="block py-1 ">Resources</a>
+    <a href="../contact/" class="block py-1 text-blue-600 font-semibold">Contact Us</a>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="bg-gradient-to-r from-blue-900 to-teal-800 text-white py-20 pt-32">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <span class="text-teal-300 text-xs font-semibold uppercase tracking-widest">What We Offer</span>
+    <h1 class="text-5xl font-extrabold mt-2 mb-4">Our Services</h1>
+    <p class="text-blue-100 text-lg max-w-2xl mx-auto">Integrated water resources consulting — from data management and modelling to WFD compliance and capacity building.</p>
+  </div>
+</section>
+
+<!-- SERVICES GRID -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4 space-y-16">
+
+    
+    <div id="hydro" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-blue-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-chart-line text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-blue-100 text-blue-800 px-2 py-1 rounded-full">Core Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Hydrological Modelling</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We apply state-of-the-art hydrological modelling techniques to characterise catchment behaviour, quantify flow regimes and assess water availability. Our models support everything from operational water management to long-term climate resilience planning.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Flow duration curves & frequency analysis</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Rainfall-runoff model calibration/validation reports</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>HydroPRO hydrometric database and reports</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Long-term trend analysis and change detection</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Drought indices and low-flow statistics</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HydroPRO</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">SWAT</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HBV</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HEC-HMS</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Python/R</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>National hydrometeorological services</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>River basin authorities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Ministries of environment</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Water utilities</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="hydraulic" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-cyan-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-water text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-cyan-100 text-cyan-800 px-2 py-1 rounded-full">Core Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Hydraulic & Flood Modelling</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">Our hydraulic modelling team delivers 1D and 2D river and floodplain models for flood risk assessment, infrastructure design, and emergency planning. We produce regulatory-compliant flood hazard maps and hydraulic design reports.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>1D/2D hydraulic model setup and calibration</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Flood hazard & risk maps (return periods 2–500 yr)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Flood routing and dam-break analysis</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Hydraulic design for bridges, weirs and culverts</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Flood warning system support</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HEC-RAS 2D</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">MIKE FLOOD</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">InfoWorks ICM</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">ISIS/Flood Modeller</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Civil protection agencies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Transport ministries</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Municipal governments</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>EU Cohesion Fund projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="eutro" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-teal-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-flask text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-teal-100 text-teal-800 px-2 py-1 rounded-full">Specialist Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Eutrophication & Water Quality Modelling</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We model nutrient dynamics, eutrophication processes and ecological responses in rivers, lakes and reservoirs. Our water quality models quantify pollution loads, predict algal blooms and define critical thresholds for WFD compliance.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Nutrient loading assessments (N, P)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Eutrophication status classification</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Algal bloom risk assessment and early-warning</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Lake/reservoir thermal stratification modelling</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>WFD ecological status and quality ratios</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">WASP 8</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">CE-QUAL-W2</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">MIKE ECO Lab</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">EUTROMOD</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Delft3D-WAQ</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Environmental protection agencies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Lake management authorities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Water treatment utilities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>International conservation bodies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="groundwater" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-green-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-layer-group text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-green-100 text-green-800 px-2 py-1 rounded-full">Specialist Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Groundwater Modelling</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">From aquifer characterisation to contaminant transport, we deliver rigorous groundwater modelling for resource management, environmental impact assessment and WFD groundwater status assessments.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Conceptual and numerical hydrogeological models</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Groundwater flow and level simulations</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Contaminant transport and remediation design</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Aquifer vulnerability and protection zone delineation</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>WFD groundwater chemical/quantitative status</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">MODFLOW</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">FeFlow</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Visual MODFLOW</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">GMS</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">PEST</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Water supply utilities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Mining companies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Environmental regulators</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Infrastructure developers</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="climate" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-indigo-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-cloud-sun-rain text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-indigo-100 text-indigo-800 px-2 py-1 rounded-full">Strategic Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Climate Scenario Analysis & Impact Assessments</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We translate IPCC climate projections into actionable hydrological impact assessments, enabling water managers to plan adaptation strategies for changing precipitation patterns, increased drought frequency and extreme flood events.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Downscaled climate projection analysis</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Hydrological impact assessment (flows, groundwater)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Drought probability and severity assessments</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Adaptation strategy options reports</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Cost-benefit analysis of adaptation measures</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">SWAT</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HEC-HMS</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">R (climate4R)</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Python</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Ensemble climate datasets</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>National adaptation planning agencies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Development banks</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Basin management authorities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Agricultural ministries</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="monitoring" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-purple-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-satellite-dish text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-purple-100 text-purple-800 px-2 py-1 rounded-full">Technical Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Monitoring & Data Management (HydroPRO)</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We implement and optimise HydroPRO-based hydrometric and water quality monitoring programmes, including sensor networks, data quality control, and integration with national databases to meet WFD monitoring obligations.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>HydroPRO database setup and optimisation</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Monitoring programme design (WFD Art. 8)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Hydrometric station network assessment</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Data quality control and gap-filling</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Annual hydrological and WQ yearbooks</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HydroPRO</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HydroML</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">WISKI</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">ArcGIS</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Python</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Hydrometeorological services</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Environmental monitoring agencies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Basin management organisations</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>SDC/GIZ development projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="gis" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-yellow-600 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-map text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">Support Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Remote Sensing & GIS</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We integrate satellite remote sensing and advanced GIS workflows to support catchment analysis, land use classification, water body mapping, and spatial presentation of modelling outputs.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Catchment delineation and topographic analysis</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Land use/cover classification from satellite imagery</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Inundation mapping from SAR/optical imagery</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>GIS-based spatial data management</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Interactive web maps and dashboards</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">ArcGIS Pro</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">QGIS</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Google Earth Engine</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">ESA Copernicus</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">Python (GeoPandas, Rasterio)</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>All water sector clients</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Urban planning authorities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Agricultural agencies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>International development projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="wfd" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-blue-800 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-file-contract text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-blue-100 text-blue-900 px-2 py-1 rounded-full">Policy Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">WFD River Basin Management Plans</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We lead and support the preparation of WFD-compliant River Basin Management Plans (RBMPs), integrating all technical assessments into a legally compliant planning document with stakeholder engagement and reporting to the European Commission.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Basin characterisation (Article 5)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Significant water management issues report</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Environmental objectives and exemptions</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Programme of Measures (Article 11)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Full RBMP documentation and EC reporting</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Public participation process support</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">GIS</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">HydroPRO</span><span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">All modelling platforms</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Ministries of environment</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>River basin authorities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>EU candidate and member states</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>GEF/World Bank projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="capacity" class="bg-white rounded-2xl shadow-md border border-gray-100 service-card border-orange-500 overflow-hidden">
+      <div class="p-8">
+        <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-600 to-teal-500 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-graduation-cap text-white text-xl"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold bg-orange-100 text-orange-800 px-2 py-1 rounded-full">Advisory Service</span>
+              <h2 class="text-2xl font-bold text-blue-900 mt-1">Capacity Building & Training</h2>
+            </div>
+          </div>
+          <a href="../contact/" class="btn-primary text-white px-5 py-2 rounded-lg text-sm font-semibold flex-shrink-0">Request Quote</a>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6">We design and deliver technical training programmes for government agencies and professionals, covering hydrological modelling, WFD implementation, HydroPRO operation and water quality monitoring.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Deliverables</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Hands-on modelling workshops (HydroPRO, HEC-RAS, SWAT)</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>WFD implementation training courses</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Institutional strengthening programmes</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>Training manuals and e-learning materials</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-check text-teal-500 mt-0.5 flex-shrink-0"></i>On-site technical mentoring</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Software & Tools</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full border">All project tools</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-800 mb-2 text-sm uppercase tracking-wide">Typical Clients</h4>
+            <ul class="space-y-1">
+              <li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Hydrometeorological services</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Environmental agencies</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>Universities</li><li class="text-sm text-gray-600 flex gap-2"><i class="fas fa-building text-blue-400 mt-0.5 flex-shrink-0"></i>SDC/EU-funded capacity projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-gradient-to-r from-blue-900 to-teal-800 text-white text-center">
+  <h2 class="text-3xl font-bold mb-4">Need a Custom Solution?</h2>
+  <p class="text-blue-100 mb-8">Contact our experts to discuss your specific water resources challenge.</p>
+  <a href="../contact/" class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition">Get in Touch</a>
+</section>
+
+
+<footer class="bg-blue-950 text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
+      <div class="md:col-span-1">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-teal-400 flex items-center justify-center"><i class="fas fa-water text-white text-sm"></i></div>
+          <span class="font-bold text-xl">AquaModel<span class="text-teal-400">.</span></span>
+        </div>
+        <p class="text-blue-200 text-sm leading-relaxed mb-4">Science-driven water resources consultancy delivering WFD-compliant solutions across Europe and beyond.</p>
+        <div class="flex gap-3">
+          <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-teal-600 rounded-lg flex items-center justify-center transition"><i class="fab fa-linkedin text-sm"></i></a><a href="#" class="w-8 h-8 bg-blue-900 hover:bg-teal-600 rounded-lg flex items-center justify-center transition"><i class="fab fa-twitter text-sm"></i></a><a href="#" class="w-8 h-8 bg-blue-900 hover:bg-teal-600 rounded-lg flex items-center justify-center transition"><i class="fab fa-researchgate text-sm"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4 text-sm uppercase tracking-widest text-teal-400">Services</h4>
+        <ul class="space-y-2 text-sm text-blue-200">
+          <li><a href="../services/" class="hover:text-white transition">Hydrological Modelling</a></li><li><a href="../services/" class="hover:text-white transition">Hydraulic & Flood Modelling</a></li><li><a href="../services/" class="hover:text-white transition">Eutrophication Modelling</a></li><li><a href="../services/" class="hover:text-white transition">Groundwater Modelling</a></li><li><a href="../services/" class="hover:text-white transition">Climate Scenarios</a></li><li><a href="../services/" class="hover:text-white transition">WFD Basin Mgmt Plans</a></li><li><a href="../services/" class="hover:text-white transition">Monitoring & HydroPRO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4 text-sm uppercase tracking-widest text-teal-400">Company</h4>
+        <ul class="space-y-2 text-sm text-blue-200">
+          <li><a href="../" class="hover:text-white transition">Home</a></li><li><a href="../team/" class="hover:text-white transition">Our Team</a></li><li><a href="../projects/" class="hover:text-white transition">Projects</a></li><li><a href="../methodology/" class="hover:text-white transition">Methodology</a></li><li><a href="../tools/" class="hover:text-white transition">Tools & Technologies</a></li><li><a href="../resources/" class="hover:text-white transition">Resources</a></li><li><a href="../contact/" class="hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4 text-sm uppercase tracking-widest text-teal-400">Contact</h4>
+        <div class="space-y-3 text-sm text-blue-200">
+          <div><i class="fas fa-map-marker-alt mr-2 text-teal-400"></i>Skopje, North Macedonia</div>
+          <div><i class="fas fa-map-marker-alt mr-2 text-teal-400"></i>Vienna, Austria</div>
+          <div><i class="fas fa-envelope mr-2 text-teal-400"></i>info@aquamodel.consulting</div>
+          <div class="mt-4"><a href="../contact/" class="bg-gradient-to-r from-blue-600 to-teal-500 text-white px-4 py-2 rounded-lg text-xs font-bold inline-block">Request a Proposal</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-blue-900 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-blue-400">
+      <div>© 2026 AquaModel Consulting. All rights reserved.</div>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="#" class="hover:text-white">Terms of Service</a>
+        <a href="#" class="hover:text-white">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
